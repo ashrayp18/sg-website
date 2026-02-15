@@ -1,0 +1,2360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sante Global Industries LLP - Diversified Business Group</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-navy: #0A2647;
+            --secondary-navy: #144272;
+            --gold: #D4AF37;
+            --light-gold: #F4E4C1;
+            --white: #FFFFFF;
+            --light-gray: #F5F5F5;
+            --text-gray: #4A4A4A;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-gray);
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 38, 71, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: 1px;
+            cursor: pointer;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, var(--primary-navy) 0%, var(--secondary-navy) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+            margin-top: 70px;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 2rem;
+            z-index: 1;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .hero .gold-text {
+            color: var(--gold);
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2rem;
+            color: var(--light-gold);
+        }
+
+        .hero .tagline {
+            font-size: 1.1rem;
+            font-style: italic;
+            margin-top: 1rem;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: var(--gold);
+            color: var(--primary-navy);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin-top: 1rem;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: var(--light-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Business Cards */
+        .businesses-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            padding: 2rem;
+        }
+
+        .business-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.4s;
+            cursor: pointer;
+        }
+
+        .business-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+
+        .business-card-header {
+            height: 200px;
+            background: linear-gradient(135deg, var(--secondary-navy), var(--primary-navy));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .business-icon {
+            font-size: 4rem;
+            color: var(--gold);
+            z-index: 1;
+        }
+
+        .business-card-content {
+            padding: 2rem;
+        }
+
+        .business-card h3 {
+            font-size: 1.8rem;
+            color: var(--primary-navy);
+            margin-bottom: 0.5rem;
+        }
+
+        .business-card .brand-name {
+            font-size: 1.1rem;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .business-card p {
+            color: var(--text-gray);
+            margin-bottom: 1.5rem;
+        }
+
+        .learn-more {
+            color: var(--primary-navy);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: gap 0.3s;
+        }
+
+        .learn-more:hover {
+            gap: 1rem;
+            color: var(--gold);
+        }
+
+        /* Stats Section */
+        .stats {
+            background: var(--primary-navy);
+            color: var(--white);
+        }
+
+        .stats-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Product Styles */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .product-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .product-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-item-content {
+            padding: 1.5rem;
+        }
+
+        .product-item h4 {
+            color: var(--primary-navy);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .product-item p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .view-details-btn {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            background: var(--gold);
+            color: var(--primary-navy);
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+
+        .view-details-btn:hover {
+            background: var(--light-gold);
+            transform: translateX(5px);
+        }
+
+        /* Catalog Section */
+        .catalog-section {
+            background: var(--light-gray);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 3rem 0;
+        }
+
+        .catalog-section h3 {
+            color: var(--primary-navy);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .catalog-download {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .catalog-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .catalog-icon {
+            font-size: 2.5rem;
+        }
+
+        .catalog-details h4 {
+            color: var(--primary-navy);
+            margin-bottom: 0.3rem;
+        }
+
+        .catalog-details p {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            background: var(--gold);
+            color: var(--primary-navy);
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .download-btn:hover {
+            background: var(--light-gold);
+            transform: translateY(-2px);
+        }
+
+        /* Product Detail Page */
+        .product-detail-hero {
+            background: linear-gradient(135deg, var(--primary-navy), var(--secondary-navy));
+            color: white;
+            padding: 6rem 2rem 3rem;
+            text-align: center;
+        }
+
+        .product-detail-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-detail-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .product-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .product-gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .main-product-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .thumbnail-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+        }
+
+        .thumbnail {
+            width: 100%;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 5px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: border 0.3s;
+        }
+
+        .thumbnail:hover,
+        .thumbnail.active {
+            border-color: var(--gold);
+        }
+
+        .product-info h2 {
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .product-specs {
+            background: var(--light-gray);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 1.5rem 0;
+        }
+
+        .spec-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .spec-item:last-child {
+            border-bottom: none;
+        }
+
+        .spec-label {
+            font-weight: 600;
+            color: var(--primary-navy);
+        }
+
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            background: var(--secondary-navy);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin-bottom: 2rem;
+            cursor: pointer;
+        }
+
+        .back-button:hover {
+            background: var(--primary-navy);
+        }
+
+        /* Page Content */
+        .page-content {
+            display: none;
+            min-height: 100vh;
+            padding-top: 70px;
+        }
+
+        .page-content.active {
+            display: block;
+        }
+
+        .page-hero {
+            background: linear-gradient(135deg, var(--primary-navy), var(--secondary-navy));
+            color: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .page-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .page-hero p {
+            font-size: 1.3rem;
+            color: var(--light-gold);
+        }
+
+        .content-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .feature-box {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .feature-box h3 {
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+        }
+
+        .project-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .project-card-content {
+            padding: 2rem;
+        }
+
+        .project-card h3 {
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+        }
+
+        .project-status {
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            background: var(--gold);
+            color: var(--primary-navy);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--primary-navy);
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background: var(--gold);
+            color: var(--primary-navy);
+            padding: 1rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: var(--light-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .contact-info {
+            max-width: 800px;
+            margin: 3rem auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .contact-info-box {
+            text-align: center;
+            padding: 2rem;
+            background: var(--light-gray);
+            border-radius: 10px;
+        }
+
+        .contact-info-box h4 {
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-navy);
+            color: var(--white);
+            padding: 3rem 2rem 1rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+            cursor: pointer;
+        }
+
+        .footer-section a:hover {
+            opacity: 1;
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+        }
+
+        .external-link-btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: var(--gold);
+            color: var(--primary-navy);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin-top: 2rem;
+        }
+
+        .external-link-btn:hover {
+            background: var(--light-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .about-preview {
+            background: var(--light-gray);
+        }
+
+        .about-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        
+        /* Premium 3D Cup Stage */
+        #cup-3d-canvas {
+            border-radius: 24px;
+            background: radial-gradient(circle at 30% 20%, rgba(212,175,55,0.18), rgba(255,255,255,0.02) 40%, rgba(0,0,0,0) 70%);
+            box-shadow: 0 25px 80px rgba(0,0,0,0.35);
+            position: relative;
+            overflow: hidden;
+        }
+
+        #cup-3d-canvas::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 70% 30%, rgba(255,255,255,0.10), rgba(255,255,255,0) 55%);
+            pointer-events: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .businesses-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-detail-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+
+            /* Make paper cups page responsive */
+            #paper-cups-page > div > div > div:first-child {
+                grid-template-columns: 1fr !important;
+                text-align: center;
+            }
+
+            #paper-cups-page h1 {
+                font-size: 2.5rem !important;
+            }
+
+            #paper-cups-page > div > div > div:nth-child(2) {
+                grid-template-columns: 1fr !important;
+            }
+
+            #cup-3d-canvas {
+                width: 100% !important;
+                height: 400px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Load Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="navigateTo('home')">SANTE GLOBAL</div>
+            <ul class="nav-links">
+                <li><a onclick="navigateTo('home')">Home</a></li>
+                <li><a onclick="navigateTo('about')">About Us</a></li>
+                <li><a onclick="navigateToBusinesses()">Our Businesses</a></li>
+                <li><a onclick="navigateTo('contact')">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="home-page" class="page-content active">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>SANTE GLOBAL <span class="gold-text">INDUSTRIES LLP</span></h1>
+                <p>A Diversified Business Group</p>
+                <p class="tagline">"Building Tomorrow, Delivering Today - 32 Years of Excellence"</p>
+                <a onclick="scrollToBusinesses()" class="cta-button">Explore Our Businesses</a>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>32+</h3>
+                    <p>Years of Excellence</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5</h3>
+                    <p>Business Verticals</p>
+                </div>
+                <div class="stat-item">
+                    <h3>25+</h3>
+                    <p>Countries Served</p>
+                </div>
+                <div class="stat-item">
+                    <h3>1000+</h3>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="businesses">
+            <h2 class="section-title">Our Business Divisions</h2>
+            <p class="section-subtitle">Sante Global Industries LLP operates across multiple sectors, delivering excellence and innovation in every venture.</p>
+            
+            <div class="businesses-grid">
+                <div class="business-card" onclick="navigateTo('raw-materials')">
+                    <div class="business-card-header">
+                        <div class="business-icon">📦</div>
+                    </div>
+                    <div class="business-card-content">
+                        <h3>Raw Materials</h3>
+                        <div class="brand-name">Sante Global Industries</div>
+                        <p>Premium raw materials for paper packaging industry including flutes, laminates, and cup stock solutions.</p>
+                        <a class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="business-card" onclick="navigateTo('paper-cups')">
+                    <div class="business-card-header">
+                        <div class="business-icon">☕</div>
+                    </div>
+                    <div class="business-card-content">
+                        <h3>Paper Cups</h3>
+                        <div class="brand-name">DivinaEco Pack</div>
+                        <p>Eco-friendly paper cups and sustainable packaging solutions for the food & beverage industry.</p>
+                        <a class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="business-card" onclick="navigateTo('pharma')">
+                    <div class="business-card-header">
+                        <div class="business-icon">⚕️</div>
+                    </div>
+                    <div class="business-card-content">
+                        <h3>Pharmaceutical Supplies</h3>
+                        <div class="brand-name">ManikPharma</div>
+                        <p>Comprehensive range of surgical products and medical supplies for healthcare institutions.</p>
+                        <a class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="business-card" onclick="navigateTo('construction')">
+                    <div class="business-card-header">
+                        <div class="business-icon">🏗️</div>
+                    </div>
+                    <div class="business-card-content">
+                        <h3>Construction</h3>
+                        <div class="brand-name">OmSanti Group</div>
+                        <p>Premium residential and commercial construction projects with a focus on quality and timely delivery.</p>
+                        <a class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="business-card" onclick="navigateTo('plastic-products')">
+                    <div class="business-card-header">
+                        <div class="business-icon">🪑</div>
+                    </div>
+                    <div class="business-card-content">
+                        <h3>Plastic Products</h3>
+                        <div class="brand-name">Himalaya Group</div>
+                        <p>Durable plastic products including water storage tanks, furniture, and household essentials.</p>
+                        <a class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-preview">
+            <div class="about-content">
+                <h2 class="section-title">About Sante Global Industries</h2>
+                <p>With over three decades of excellence, Sante Global Industries LLP has evolved into a diversified business group serving multiple industries across the globe. Our commitment to quality, innovation, and customer satisfaction drives everything we do.</p>
+                <a onclick="navigateTo('about')" class="cta-button">Learn More About Us</a>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sante Global Industries LLP</h4>
+                    <p>Building Tomorrow, Delivering Today</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Our Businesses</h4>
+                    <ul>
+                        <li><a onclick="navigateTo('raw-materials')">Raw Materials</a></li>
+                        <li><a onclick="navigateTo('paper-cups')">DivinaEco Pack</a></li>
+                        <li><a onclick="navigateTo('pharma')">ManikPharma</a></li>
+                        <li><a onclick="navigateTo('construction')">OmSanti Group</a></li>
+                        <li><a onclick="navigateTo('plastic-products')">Himalaya Group</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a onclick="navigateTo('about')">About Us</a></li>
+                        <li><a onclick="navigateTo('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Plot No H-2/1, Awdhan MIDC<br>
+                    Near Laling Toll Plaza<br>
+                    Dhule, Maharashtra 424006</p>
+                    <p>Email: connectus@santeglobal.co</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sante Global Industries LLP. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- RAW MATERIALS PAGE -->
+    <div id="raw-materials-page" class="page-content">
+        <div class="page-hero">
+            <h1>Raw Materials Division</h1>
+            <p>Sante Global Industries - Your Trusted Partner in Paper Packaging Materials</p>
+        </div>
+        <div class="content-section">
+            <h2 style="color: var(--primary-navy); margin-bottom: 2rem;">Premium Raw Materials for Packaging Industry</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                With over 32 years of expertise in the packaging industry, Sante Global Industries LLP is a leading supplier of high-quality raw materials for paper packaging manufacturers worldwide. We export to over 25 countries, maintaining the highest standards of quality and reliability.
+            </p>
+
+            <!-- Products with Images -->
+            <h3 style="color: var(--primary-navy); margin: 3rem 0 1.5rem;">Our Product Range</h3>
+            <div class="product-grid">
+                <div class="product-item" onclick="navigateTo('product-detail', 'paper-flutes')">
+                    <img src="https://images.unsplash.com/photo-1602524206684-bc8e9022a44b?w=400&h=300&fit=crop" alt="Paper Flutes" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Paper Flutes</h4>
+                        <p>High-quality corrugated paper flutes for various packaging applications.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'laminates')">
+                    <img src="https://images.unsplash.com/photo-1553835973-dec43bfddbeb?w=400&h=300&fit=crop" alt="Film & Foil Laminates" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Film & Foil Laminates</h4>
+                        <p>Premium laminates for enhanced packaging protection and aesthetics.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'cup-stock')">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop" alt="Cup Stock Fans" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Cup Stock Fans</h4>
+                        <p>Specialized cup stock materials for paper cup manufacturing.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'ripple-fans')">
+                    <img src="https://images.unsplash.com/photo-1563904092230-7ec217b65fe2?w=400&h=300&fit=crop" alt="Ripple Fans" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Ripple Fans</h4>
+                        <p>Innovative ripple wall materials for insulated cup solutions.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'stiffener-paper')">
+                    <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=400&h=300&fit=crop" alt="Stiffener Paper" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Stiffener Paper</h4>
+                        <p>Reinforcement materials for structural packaging integrity.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Catalog Section -->
+            <div class="catalog-section">
+                <h3>Download Our Catalogs</h3>
+                <div class="catalog-download">
+                    <div class="catalog-info">
+                        <div class="catalog-icon">📄</div>
+                        <div class="catalog-details">
+                            <h4>Raw Materials Product Catalog</h4>
+                            <p>Complete range of raw materials with specifications - 2026 Edition</p>
+                        </div>
+                    </div>
+                    <a href="#" class="download-btn" onclick="alert('Catalog download will be available soon!'); return false;">
+                        Download PDF ↓
+                    </a>
+                </div>
+                <div class="catalog-download">
+                    <div class="catalog-info">
+                        <div class="catalog-icon">📊</div>
+                        <div class="catalog-details">
+                            <h4>Technical Specifications</h4>
+                            <p>Detailed technical specifications and quality standards</p>
+                        </div>
+                    </div>
+                    <a href="#" class="download-btn" onclick="alert('Catalog download will be available soon!'); return false;">
+                        Download PDF ↓
+                    </a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a onclick="navigateTo('contact')" class="cta-button">Request a Quote</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAPER CUPS PAGE -->
+    <div id="paper-cups-page" class="page-content">
+        <div style="background: linear-gradient(135deg, var(--primary-navy) 0%, var(--secondary-navy) 100%); padding: 80px 2rem 4rem; min-height: 90vh;">
+            <div style="max-width: 1400px; margin: 0 auto;">
+                <!-- Header Badge -->
+                <div style="display: inline-block; padding: 0.5rem 1.5rem; border: 2px solid var(--gold); border-radius: 25px; margin-bottom: 2rem;">
+                    <span style="color: var(--gold); font-size: 0.85rem; font-weight: 600; letter-spacing: 2px;">✦ OUR SISTER BRAND</span>
+                </div>
+
+                <!-- Main Content Grid -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 4rem;">
+                    <!-- Left Side - Content -->
+                    <div>
+                        <h1 style="font-size: 3.5rem; color: white; margin-bottom: 1rem; line-height: 1.2;">
+                            Meet<br>
+                            <span style="color: var(--gold); font-style: italic; font-family: Georgia, serif;">DivinaECO Pack</span>
+                        </h1>
+                        
+                        <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                            Our premium paper cup brand engineered for modern cafes, restaurants and QSRs. Every cup is food-grade certified, biodegradable and beautifully printable — built on the same 32-year legacy as Sante Global.
+                        </p>
+
+                        <!-- Features List -->
+                        <div style="margin-bottom: 2rem;">
+                            <div style="display: flex; align-items: start; gap: 1rem; margin-bottom: 1rem;">
+                                <span style="color: var(--gold); font-size: 1.5rem; line-height: 1;">●</span>
+                                <div>
+                                    <strong style="color: white; font-size: 1.05rem;">Sizes 2 Oz to 32 Oz</strong>
+                                    <span style="color: rgba(255,255,255,0.8);"> — covers every beverage from espresso shots to large cold drinks.</span>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: start; gap: 1rem; margin-bottom: 1rem;">
+                                <span style="color: var(--gold); font-size: 1.5rem; line-height: 1;">●</span>
+                                <div>
+                                    <strong style="color: white; font-size: 1.05rem;">Custom Full-Colour Printing</strong>
+                                    <span style="color: rgba(255,255,255,0.8);"> — 4-colour flexo on all cup sizes with low minimum block.</span>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: start; gap: 1rem; margin-bottom: 1rem;">
+                                <span style="color: var(--gold); font-size: 1.5rem; line-height: 1;">●</span>
+                                <div>
+                                    <strong style="color: white; font-size: 1.05rem;">Ripple and Double Wall Cups</strong>
+                                    <span style="color: rgba(255,255,255,0.8);"> — superior heat insulation without a separate sleeve.</span>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: start; gap: 1rem; margin-bottom: 1rem;">
+                                <span style="color: var(--gold); font-size: 1.5rem; line-height: 1;">●</span>
+                                <div>
+                                    <strong style="color: white; font-size: 1.05rem;">100% Food Grade and Biodegradable</strong>
+                                    <span style="color: rgba(255,255,255,0.8);"> — certified safe, certified eco, zero compromise.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CTA Button -->
+                        <div style="margin-top: 2.5rem;">
+                            <a href="https://divinaeco.com" target="_blank" style="display: inline-block; padding: 1rem 2.5rem; background: var(--gold); color: var(--primary-navy); text-decoration: none; border-radius: 30px; font-weight: 700; font-size: 1.1rem; transition: all 0.3s; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);">
+                                Visit DivinaECO Pack →
+                            </a>
+                            <a onclick="navigateTo('contact')" style="display: inline-block; padding: 1rem 2.5rem; background: transparent; border: 2px solid white; color: white; text-decoration: none; border-radius: 30px; font-weight: 600; font-size: 1.1rem; margin-left: 1rem; cursor: pointer; transition: all 0.3s;">
+                                Contact Us
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Side - 3D Paper Cup -->
+                    <div style="display: flex; justify-content: center; align-items: center; position: relative;">
+                        <div id="cup-3d-canvas" style="width: 500px; height: 500px;"></div>
+                    </div>
+                </div>
+
+                <!-- Product Range Cards -->
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 4rem;">
+                    <!-- Single Wall Cups -->
+                    <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border-radius: 15px; overflow: hidden; cursor: pointer; transition: transform 0.3s;" onclick="navigateTo('product-detail', 'coffee-cups')">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=250&fit=crop" style="width: 100%; height: 200px; object-fit: cover;">
+                        <div style="padding: 1.5rem;">
+                            <div style="display: inline-block; padding: 0.3rem 0.8rem; background: rgba(212, 175, 55, 0.2); border-radius: 15px; margin-bottom: 0.8rem;">
+                                <span style="color: var(--gold); font-size: 0.75rem; font-weight: 600; letter-spacing: 1px;">CLASSIC</span>
+                            </div>
+                            <h3 style="color: white; font-size: 1.4rem; margin-bottom: 0.5rem;">Single Wall Cups</h3>
+                            <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Standard PE-lined cups for hot and cold drinks · 4 Oz to 20 Oz</p>
+                        </div>
+                    </div>
+
+                    <!-- Double Wall Cups -->
+                    <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border-radius: 15px; overflow: hidden; cursor: pointer; transition: transform 0.3s;" onclick="navigateTo('product-detail', 'cold-drink-cups')">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&h=250&fit=crop" style="width: 100%; height: 200px; object-fit: cover;">
+                        <div style="padding: 1.5rem;">
+                            <div style="display: inline-block; padding: 0.3rem 0.8rem; background: rgba(212, 175, 55, 0.2); border-radius: 15px; margin-bottom: 0.8rem;">
+                                <span style="color: var(--gold); font-size: 0.75rem; font-weight: 600; letter-spacing: 1px;">INSULATED</span>
+                            </div>
+                            <h3 style="color: white; font-size: 1.4rem; margin-bottom: 0.5rem;">Double Wall Cups</h3>
+                            <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Air-gap insulation · No sleeve needed · Stays cool to the touch</p>
+                        </div>
+                    </div>
+
+                    <!-- Ripple Wall Cups -->
+                    <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border-radius: 15px; overflow: hidden; cursor: pointer; transition: transform 0.3s;" onclick="navigateTo('product-detail', 'ripple-cups')">
+                        <img src="https://images.unsplash.com/photo-1556881287-d31ca40e1852?w=400&h=250&fit=crop" style="width: 100%; height: 200px; object-fit: cover;">
+                        <div style="padding: 1.5rem;">
+                            <div style="display: inline-block; padding: 0.3rem 0.8rm; background: rgba(212, 175, 55, 0.2); border-radius: 15px; margin-bottom: 0.8rem;">
+                                <span style="color: var(--gold); font-size: 0.75rem; font-weight: 600; letter-spacing: 1px;">PREMIUM</span>
+                            </div>
+                            <h3 style="color: white; font-size: 1.4rem; margin-bottom: 0.5rem;">Ripple Wall Cups</h3>
+                            <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">Corrugated outer wrap · Superior grip and thermal protection</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Catalog Section -->
+                <div style="margin-top: 4rem; background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); border-radius: 15px; padding: 2.5rem;">
+                    <h3 style="color: white; margin-bottom: 1.5rem; font-size: 1.8rem;">Download Product Catalogs</h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div style="display: flex; align-items: center; justify-content: space-between; background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 10px;">
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="font-size: 2.5rem;">📄</div>
+                                <div>
+                                    <h4 style="color: white; margin-bottom: 0.3rem;">DivinaEco Pack Catalog</h4>
+                                    <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Complete range with specifications - 2026 Edition</p>
+                                </div>
+                            </div>
+                            <a href="#" onclick="alert('Catalog download will be available soon!'); return false;" style="padding: 0.8rem 1.5rem; background: var(--gold); color: var(--primary-navy); text-decoration: none; border-radius: 25px; font-weight: 600; white-space: nowrap;">
+                                Download ↓
+                            </a>
+                        </div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 10px;">
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="font-size: 2.5rem;">📊</div>
+                                <div>
+                                    <h4 style="color: white; margin-bottom: 0.3rem;">Technical Specifications</h4>
+                                    <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Detailed product specifications and certifications</p>
+                                </div>
+                            </div>
+                            <a href="#" onclick="alert('Catalog download will be available soon!'); return false;" style="padding: 0.8rem 1.5rem; background: var(--gold); color: var(--primary-navy); text-decoration: none; border-radius: 25px; font-weight: 600; white-space: nowrap;">
+                                Download ↓
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PHARMA PAGE -->
+    <div id="pharma-page" class="page-content">
+        <div class="page-hero">
+            <h1>ManikPharma</h1>
+            <p>Reliable Pharmaceutical & Surgical Supplies for Healthcare Excellence</p>
+        </div>
+        <div class="content-section">
+            <h2 style="color: var(--primary-navy); margin-bottom: 2rem;">Healthcare Supply Solutions</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                ManikPharma, under the Sante Global Industries umbrella, is dedicated to supplying high-quality surgical products and medical equipment to healthcare institutions, hospitals, and clinics.
+            </p>
+
+            <!-- Products with Images -->
+            <h3 style="color: var(--primary-navy); margin: 3rem 0 1.5rem;">Our Product Categories</h3>
+            <div class="product-grid">
+                <div class="product-item" onclick="navigateTo('product-detail', 'surgical-instruments')">
+                    <img src="https://images.unsplash.com/photo-1583911860205-72f8ac8ddcbe?w=400&h=300&fit=crop" alt="Surgical Instruments" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Surgical Instruments</h4>
+                        <p>Precision surgical tools and equipment for various medical procedures.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'medical-disposables')">
+                    <img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?w=400&h=300&fit=crop" alt="Medical Disposables" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Medical Disposables</h4>
+                        <p>High-quality disposable medical supplies including gloves, syringes, and more.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'lab-equipment')">
+                    <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=400&h=300&fit=crop" alt="Laboratory Equipment" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Laboratory Equipment</h4>
+                        <p>Essential laboratory supplies and diagnostic equipment.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'hospital-supplies')">
+                    <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=400&h=300&fit=crop" alt="Hospital Supplies" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Hospital Supplies</h4>
+                        <p>Comprehensive range of hospital furniture and patient care products.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'ppe')">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&h=300&fit=crop" alt="PPE Equipment" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Safety Equipment (PPE)</h4>
+                        <p>Personal protective equipment and safety gear for healthcare workers.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Catalog Section -->
+            <div class="catalog-section">
+                <h3>Download ManikPharma Catalogs</h3>
+                <div class="catalog-download">
+                    <div class="catalog-info">
+                        <div class="catalog-icon">📄</div>
+                        <div class="catalog-details">
+                            <h4>ManikPharma Product Catalog</h4>
+                            <p>Complete range of surgical products and medical supplies - 2026 Edition</p>
+                        </div>
+                    </div>
+                    <a href="#" class="download-btn" onclick="alert('Catalog download will be available soon!'); return false;">
+                        Download PDF ↓
+                    </a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a onclick="navigateTo('contact')" class="cta-button">Request Product Catalog</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONSTRUCTION PAGE -->
+    <div id="construction-page" class="page-content">
+        <div class="page-hero">
+            <h1>OmSanti Group</h1>
+            <p>Building Dreams with Quality and Precision</p>
+        </div>
+        <div class="content-section">
+            <h2 style="color: var(--primary-navy); margin-bottom: 2rem;">Premium Construction & Real Estate</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                OmSanti Group, a construction division of Sante Global Industries LLP, specializes in developing high-quality residential and commercial properties.
+            </p>
+
+            <h3 style="color: var(--primary-navy); margin: 3rem 0 1.5rem;">Current Projects</h3>
+            
+            <div class="product-grid">
+                <div class="product-item" onclick="navigateTo('product-detail', 'commercial-1')">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop" alt="Commercial Project 1" class="product-image">
+                    <div class="product-item-content">
+                        <span class="project-status">🚧 Ongoing</span>
+                        <h4>Commercial Complex - Project 1</h4>
+                        <p>Modern multi-story commercial building in prime location.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'commercial-2')">
+                    <img src="https://images.unsplash.com/photo-1494145904049-0dca59b4bbad?w=400&h=300&fit=crop" alt="Commercial Project 2" class="product-image">
+                    <div class="product-item-content">
+                        <span class="project-status">🚧 Ongoing</span>
+                        <h4>Commercial Complex - Project 2</h4>
+                        <p>Premium commercial development with contemporary design.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'apartment')">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=400&h=300&fit=crop" alt="Luxury Apartment" class="product-image">
+                    <div class="product-item-content">
+                        <span class="project-status">🚧 Ongoing</span>
+                        <h4>Luxury Apartment Complex</h4>
+                        <p>Prestigious residential project with modern amenities.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Catalog Section -->
+            <div class="catalog-section">
+                <h3>Download Project Brochures</h3>
+                <div class="catalog-download">
+                    <div class="catalog-info">
+                        <div class="catalog-icon">📄</div>
+                        <div class="catalog-details">
+                            <h4>OmSanti Group Projects Brochure</h4>
+                            <p>Complete information about our ongoing and upcoming projects</p>
+                        </div>
+                    </div>
+                    <a href="#" class="download-btn" onclick="alert('Catalog download will be available soon!'); return false;">
+                        Download PDF ↓
+                    </a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a onclick="navigateTo('contact')" class="cta-button">Inquire About Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PLASTIC PRODUCTS PAGE -->
+    <div id="plastic-products-page" class="page-content">
+        <div class="page-hero">
+            <h1>Himalaya Group</h1>
+            <p>Durable Plastic Solutions for Every Need</p>
+        </div>
+        <div class="content-section">
+            <h2 style="color: var(--primary-navy); margin-bottom: 2rem;">Quality Plastic Products</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                Himalaya Group, a division of Sante Global Industries LLP, manufactures and supplies a comprehensive range of high-quality plastic products.
+            </p>
+
+            <!-- Products with Images -->
+            <h3 style="color: var(--primary-navy); margin: 3rem 0 1.5rem;">Our Product Range</h3>
+            <div class="product-grid">
+                <div class="product-item" onclick="navigateTo('product-detail', 'water-tanks')">
+                    <img src="https://images.unsplash.com/photo-1580674285054-bed31e145f59?w=400&h=300&fit=crop" alt="Water Storage Tanks" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Water Storage Tanks</h4>
+                        <p>Heavy-duty rooftop water storage tanks in various capacities.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'plastic-chairs')">
+                    <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=400&h=300&fit=crop" alt="Plastic Chairs" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Plastic Chairs</h4>
+                        <p>Comfortable and durable plastic chairs for indoor and outdoor use.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'plastic-tables')">
+                    <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=400&h=300&fit=crop" alt="Plastic Tables" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Plastic Tables</h4>
+                        <p>Sturdy plastic tables suitable for homes, offices, and events.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+
+                <div class="product-item" onclick="navigateTo('product-detail', 'household-items')">
+                    <img src="https://images.unsplash.com/photo-1584622781867-b2caedb30137?w=400&h=300&fit=crop" alt="Household Items" class="product-image">
+                    <div class="product-item-content">
+                        <h4>Household Items</h4>
+                        <p>Essential plastic household products including storage containers and bins.</p>
+                        <a class="view-details-btn">View Details →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Catalog Section -->
+            <div class="catalog-section">
+                <h3>Download Himalaya Group Catalogs</h3>
+                <div class="catalog-download">
+                    <div class="catalog-info">
+                        <div class="catalog-icon">📄</div>
+                        <div class="catalog-details">
+                            <h4>Himalaya Group Product Catalog</h4>
+                            <p>Complete range of plastic products - 2026 Edition</p>
+                        </div>
+                    </div>
+                    <a href="#" class="download-btn" onclick="alert('Catalog download will be available soon!'); return false;">
+                        Download PDF ↓
+                    </a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a onclick="navigateTo('contact')" class="cta-button">Get Product Catalog</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT DETAIL PAGE (Universal template) -->
+    <div id="product-detail-page" class="page-content">
+        <div class="product-detail-hero">
+            <h1 id="product-detail-title">Product Name</h1>
+            <p id="product-detail-subtitle">Product Category</p>
+        </div>
+        <div class="product-detail-container">
+            <a class="back-button" onclick="navigateBack()">← Back to Products</a>
+            
+            <div class="product-detail-grid">
+                <div class="product-gallery">
+                    <img id="main-image" src="https://images.unsplash.com/photo-1602524206684-bc8e9022a44b?w=600&h=400&fit=crop" alt="Product" class="main-product-image">
+                    <div class="thumbnail-grid">
+                        <img src="https://images.unsplash.com/photo-1602524206684-bc8e9022a44b?w=150&h=100&fit=crop" alt="View 1" class="thumbnail active" onclick="changeMainImage(this)">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=150&h=100&fit=crop" alt="View 2" class="thumbnail" onclick="changeMainImage(this)">
+                        <img src="https://images.unsplash.com/photo-1553835973-dec43bfddbeb?w=150&h=100&fit=crop" alt="View 3" class="thumbnail" onclick="changeMainImage(this)">
+                        <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=150&h=100&fit=crop" alt="View 4" class="thumbnail" onclick="changeMainImage(this)">
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h2 id="product-name">Product Name</h2>
+                    <p id="product-description" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                        This is a high-quality product designed to meet your specific needs. Our products are manufactured using the finest materials and latest technology to ensure superior performance and durability.
+                    </p>
+
+                    <div class="product-specs">
+                        <h3 style="color: var(--primary-navy); margin-bottom: 1rem;">Product Specifications</h3>
+                        <div id="product-specs-content">
+                            <div class="spec-item">
+                                <span class="spec-label">Material:</span>
+                                <span>Premium Quality</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Certification:</span>
+                                <span>ISO Certified</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Availability:</span>
+                                <span>In Stock</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">MOQ:</span>
+                                <span>Contact for details</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="background: var(--primary-navy); color: white; padding: 2rem; border-radius: 10px; text-align: center; margin-top: 2rem;">
+                        <h3 style="margin-bottom: 1rem;">Interested in this product?</h3>
+                        <p style="margin-bottom: 1.5rem;">Contact us for detailed specifications, pricing, and availability.</p>
+                        <a onclick="navigateTo('contact')" class="cta-button">Get a Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem;">
+                <h3 style="color: var(--primary-navy); margin-bottom: 1rem;">Features & Benefits</h3>
+                <div class="content-grid">
+                    <div class="feature-box">
+                        <h4>✓ Premium Quality</h4>
+                        <p>Made from the finest materials ensuring long-lasting performance.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>✓ Certified Products</h4>
+                        <p>All products meet international quality and safety standards.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>✓ Customization Available</h4>
+                        <p>Custom sizes and specifications available on request.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about-page" class="page-content">
+        <div class="page-hero">
+            <h1>About Sante Global Industries LLP</h1>
+            <p>32 Years of Excellence, Innovation, and Growth</p>
+        </div>
+        <div class="content-section">
+            <h2 style="color: var(--primary-navy); margin-bottom: 2rem;">Our Story</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                Sante Global Industries LLP is a diversified business group with over three decades of experience in multiple industries. What started as a packaging materials business has grown into a multi-vertical enterprise spanning raw materials, eco-friendly packaging, pharmaceuticals, construction, and plastic products.
+            </p>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                Our journey of 32 years has been marked by continuous growth, innovation, and an unwavering commitment to quality. Today, we operate through five specialized divisions, each excelling in its respective field while upholding the core values that define Sante Global Industries.
+            </p>
+
+            <h3 style="color: var(--primary-navy); margin: 3rem 0 1.5rem;">Our Vision</h3>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                To be a leading diversified business group recognized globally for excellence, innovation, and sustainable growth across all our verticals.
+            </p>
+
+            <h3 style="color: var(--primary-navy); margin: 3rem 0 1.5rem;">Our Mission</h3>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                To deliver superior products and services across our business divisions while maintaining the highest standards of quality, customer satisfaction, and environmental responsibility.
+            </p>
+
+            <h3 style="color: var(--primary-navy); margin: 3rem 0 1.5rem;">Our Core Values</h3>
+            <div class="content-grid">
+                <div class="feature-box">
+                    <h3>🎯 Excellence</h3>
+                    <p>We strive for excellence in everything we do, from product quality to customer service.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>🤝 Integrity</h3>
+                    <p>We conduct business with honesty, transparency, and ethical practices.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>💡 Innovation</h3>
+                    <p>We continuously innovate to meet evolving market needs and stay ahead of the curve.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>👥 Customer Focus</h3>
+                    <p>Customer satisfaction is at the heart of our business decisions and operations.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>🌱 Sustainability</h3>
+                    <p>We are committed to sustainable practices that benefit both business and environment.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>🏆 Quality</h3>
+                    <p>We never compromise on quality, ensuring the highest standards in all our products.</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <h3 style="color: var(--primary-navy); margin-bottom: 1rem;">Ready to Work With Us?</h3>
+                <a onclick="navigateTo('contact')" class="cta-button">Get in Touch</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div id="contact-page" class="page-content">
+        <div class="page-hero">
+            <h1>Contact Us</h1>
+            <p>We'd Love to Hear From You</p>
+        </div>
+        <div class="content-section">
+            <div class="contact-info">
+                <div class="contact-info-box">
+                    <h4>📍 Address</h4>
+                    <p>Plot No H-2/1, Awdhan MIDC<br>
+                    Near Laling Toll Plaza<br>
+                    Dhule, Maharashtra 424006<br>
+                    India</p>
+                </div>
+                <div class="contact-info-box">
+                    <h4>📧 Email</h4>
+                    <p>connectus@santeglobal.co<br>
+                    santeglobal21@gmail.com</p>
+                </div>
+                <div class="contact-info-box">
+                    <h4>🕐 Business Hours</h4>
+                    <p>Monday - Saturday<br>
+                    9:00 AM - 6:00 PM</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2 style="color: var(--primary-navy); text-align: center; margin-bottom: 2rem;">Send Us a Message</h2>
+                <form onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="division">Which Division Are You Interested In? *</label>
+                        <select id="division" name="division" required>
+                            <option value="">Select a division...</option>
+                            <option value="raw-materials">Raw Materials - Sante Global</option>
+                            <option value="paper-cups">Paper Cups - DivinaEco Pack</option>
+                            <option value="pharma">Pharmaceutical - ManikPharma</option>
+                            <option value="construction">Construction - OmSanti Group</option>
+                            <option value="plastic">Plastic Products - Himalaya Group</option>
+                            <option value="general">General Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <div style="text-align: center;">
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Store last visited page
+        let lastPage = 'home';
+        let currentProductCategory = '';
+
+        // Navigation function
+        function navigateTo(page, productId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page-content');
+            pages.forEach(p => p.classList.remove('active'));
+
+            // If it's a product detail page
+            if (page === 'product-detail') {
+                loadProductDetail(productId);
+                lastPage = currentProductCategory;
+                document.getElementById('product-detail-page').classList.add('active');
+            } else {
+                // Show selected page
+                const targetPage = document.getElementById(page + '-page');
+                if (targetPage) {
+                    targetPage.classList.add('active');
+                    lastPage = page;
+                    
+                    // Initialize 3D cup if navigating to paper cups page
+                    if (page === 'paper-cups') {
+                        setTimeout(init3DCup, 100);
+                    }
+                }
+            }
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Navigate to businesses section
+        function navigateToBusinesses() {
+            // First go to home page
+            navigateTo('home');
+            // Then scroll to businesses section after a brief delay
+            setTimeout(() => {
+                scrollToBusinesses();
+            }, 300);
+        }
+
+        // Scroll to businesses section on home page
+        function scrollToBusinesses() {
+            const businessSection = document.getElementById('businesses');
+            if (businessSection) {
+                const offset = 80; // Account for fixed nav
+                const elementPosition = businessSection.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - offset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        // Navigate back from product detail
+        function navigateBack() {
+            if (currentProductCategory) {
+                navigateTo(currentProductCategory);
+            } else {
+                navigateTo('home');
+            }
+        }
+
+        // Change main product image in detail view
+        function changeMainImage(thumbnail) {
+            const mainImage = document.getElementById('main-image');
+            mainImage.src = thumbnail.src.replace('w=150&h=100', 'w=600&h=400');
+            
+            // Update active thumbnail
+            document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+            thumbnail.classList.add('active');
+        }
+
+        // Load product detail based on product ID
+        function loadProductDetail(productId) {
+            const products = {
+                // Raw Materials
+                'paper-flutes': {
+                    title: 'Paper Flutes',
+                    subtitle: 'Raw Materials - Sante Global Industries',
+                    category: 'raw-materials',
+                    description: 'High-quality corrugated paper flutes manufactured for various packaging applications. Our paper flutes are designed to provide superior strength and protection for your packaging needs.',
+                    specs: [
+                        ['Material', 'Virgin Kraft Paper'],
+                        ['GSM Range', '80-200 GSM'],
+                        ['Flute Type', 'A, B, C, E, F'],
+                        ['Certification', 'ISO 9001:2015'],
+                        ['MOQ', '1 Ton'],
+                        ['Delivery', '15-20 Days']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1602524206684-bc8e9022a44b?w=600&h=400&fit=crop'
+                },
+                'laminates': {
+                    title: 'Film & Foil Laminates',
+                    subtitle: 'Raw Materials - Sante Global Industries',
+                    category: 'raw-materials',
+                    description: 'Premium film and foil laminates for enhanced packaging protection and aesthetics. Our laminates provide excellent barrier properties and visual appeal.',
+                    specs: [
+                        ['Type', 'BOPP, PET, Aluminum Foil'],
+                        ['Thickness', '12-50 Microns'],
+                        ['Width', 'Custom as per requirement'],
+                        ['Certification', 'Food Grade Certified'],
+                        ['MOQ', '500 KG'],
+                        ['Application', 'Food & Beverage Packaging']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1553835973-dec43bfddbeb?w=600&h=400&fit=crop'
+                },
+                'cup-stock': {
+                    title: 'Cup Stock Fans',
+                    subtitle: 'Raw Materials - Sante Global Industries',
+                    category: 'raw-materials',
+                    description: 'Specialized cup stock materials designed specifically for paper cup manufacturing. High-quality PE-coated paperboard ensuring leak-proof and durable cups.',
+                    specs: [
+                        ['Base Material', 'Food Grade Paperboard'],
+                        ['PE Coating', 'Single/Double Side'],
+                        ['GSM Range', '170-350 GSM'],
+                        ['Certification', 'FDA Approved'],
+                        ['Sizes', '4oz to 32oz cup sizes'],
+                        ['Print', 'Flexo/Offset Ready']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&h=400&fit=crop'
+                },
+                'ripple-fans': {
+                    title: 'Ripple Fans',
+                    subtitle: 'Raw Materials - Sante Global Industries',
+                    category: 'raw-materials',
+                    description: 'Innovative ripple wall materials for insulated cup solutions. Perfect for hot beverages requiring superior heat insulation.',
+                    specs: [
+                        ['Type', 'Triple Wall Insulation'],
+                        ['GSM', '230-280 GSM'],
+                        ['Flute Pattern', 'Custom Design Available'],
+                        ['Heat Resistance', 'Up to 100°C'],
+                        ['Application', 'Hot Beverage Cups'],
+                        ['MOQ', '1000 KG']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1563904092230-7ec217b65fe2?w=600&h=400&fit=crop'
+                },
+                'stiffener-paper': {
+                    title: 'Stiffener Paper',
+                    subtitle: 'Raw Materials - Sante Global Industries',
+                    category: 'raw-materials',
+                    description: 'High-strength reinforcement materials for structural packaging integrity. Provides excellent rigidity and support.',
+                    specs: [
+                        ['Material', 'Virgin Pulp Based'],
+                        ['GSM Range', '200-400 GSM'],
+                        ['Finish', 'Coated/Uncoated'],
+                        ['Application', 'Box Stiffeners, Packaging'],
+                        ['Certification', 'ISO Certified'],
+                        ['Availability', 'In Stock']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=600&h=400&fit=crop'
+                },
+                // Paper Cups
+                'coffee-cups': {
+                    title: 'Premium Coffee Cups',
+                    subtitle: 'DivinaEco Pack',
+                    category: 'paper-cups',
+                    description: 'Insulated coffee cups available in multiple sizes with custom branding options. Perfect for coffee shops, cafes, and restaurants.',
+                    specs: [
+                        ['Sizes', '4oz, 8oz, 12oz, 16oz, 20oz'],
+                        ['Material', 'Food Grade PE-Coated Paper'],
+                        ['Insulation', 'Double Wall Available'],
+                        ['Customization', 'Full Color Printing'],
+                        ['MOQ', '10,000 pieces per size'],
+                        ['Certification', 'FDA & FSSAI Approved']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=400&fit=crop'
+                },
+                'cold-drink-cups': {
+                    title: 'Cold Drink Cups',
+                    subtitle: 'DivinaEco Pack',
+                    category: 'paper-cups',
+                    description: 'Eco-friendly cups perfect for cold beverages, juices, and smoothies. Biodegradable and environmentally responsible.',
+                    specs: [
+                        ['Sizes', '200ml, 300ml, 400ml, 500ml'],
+                        ['Material', 'PE-Coated Paperboard'],
+                        ['Features', 'Leak-proof, Eco-friendly'],
+                        ['Print', 'Custom Branding Available'],
+                        ['Lid Compatible', 'Yes'],
+                        ['MOQ', '5,000 pieces']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&h=400&fit=crop'
+                },
+                'ripple-cups': {
+                    title: 'Ripple Wall Cups',
+                    subtitle: 'DivinaEco Pack',
+                    category: 'paper-cups',
+                    description: 'Triple-layered insulated cups for hot beverages with superior heat retention. No need for cup sleeves.',
+                    specs: [
+                        ['Sizes', '8oz, 12oz, 16oz'],
+                        ['Layers', 'Triple Wall Insulation'],
+                        ['Heat Retention', 'Excellent'],
+                        ['Material', 'Food Grade Paper'],
+                        ['Customization', 'Available'],
+                        ['Usage', 'Hot Coffee, Tea, Chocolate']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1556881287-d31ca40e1852?w=600&h=400&fit=crop'
+                },
+                // Pharma
+                'surgical-instruments': {
+                    title: 'Surgical Instruments',
+                    subtitle: 'ManikPharma',
+                    category: 'pharma',
+                    description: 'Precision surgical tools and equipment for various medical procedures. Made from high-grade stainless steel.',
+                    specs: [
+                        ['Material', 'Surgical Grade Stainless Steel'],
+                        ['Range', 'Complete Surgical Set'],
+                        ['Sterilization', 'Autoclave Compatible'],
+                        ['Certification', 'CE & ISO 13485'],
+                        ['Warranty', '1 Year Manufacturing Defect'],
+                        ['Origin', 'India']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1583911860205-72f8ac8ddcbe?w=600&h=400&fit=crop'
+                },
+                'medical-disposables': {
+                    title: 'Medical Disposables',
+                    subtitle: 'ManikPharma',
+                    category: 'pharma',
+                    description: 'High-quality disposable medical supplies including gloves, syringes, masks, and more.',
+                    specs: [
+                        ['Products', 'Gloves, Syringes, Masks, Gowns'],
+                        ['Material', 'Medical Grade'],
+                        ['Sterility', 'Pre-sterilized'],
+                        ['Certification', 'WHO GMP, ISO'],
+                        ['Packaging', 'Individual/Bulk'],
+                        ['Shelf Life', '3-5 Years']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1584362917165-526a968579e8?w=600&h=400&fit=crop'
+                },
+                'lab-equipment': {
+                    title: 'Laboratory Equipment',
+                    subtitle: 'ManikPharma',
+                    category: 'pharma',
+                    description: 'Essential laboratory supplies and diagnostic equipment for medical facilities and research labs.',
+                    specs: [
+                        ['Range', 'Microscopes, Centrifuges, Analyzers'],
+                        ['Quality', 'Laboratory Grade'],
+                        ['Warranty', '1-3 Years'],
+                        ['Service', 'Installation & Training'],
+                        ['Certification', 'ISO Certified'],
+                        ['Support', '24/7 Technical Support']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=600&h=400&fit=crop'
+                },
+                'hospital-supplies': {
+                    title: 'Hospital Supplies',
+                    subtitle: 'ManikPharma',
+                    category: 'pharma',
+                    description: 'Comprehensive range of hospital furniture and patient care products.',
+                    specs: [
+                        ['Products', 'Beds, Wheelchairs, IV Stands'],
+                        ['Material', 'Medical Grade Steel/Plastic'],
+                        ['Features', 'Adjustable, Durable'],
+                        ['Warranty', '2 Years'],
+                        ['Customization', 'Available'],
+                        ['Delivery', 'Pan India']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&h=400&fit=crop'
+                },
+                'ppe': {
+                    title: 'Personal Protective Equipment',
+                    subtitle: 'ManikPharma',
+                    category: 'pharma',
+                    description: 'Complete range of PPE and safety gear for healthcare workers.',
+                    specs: [
+                        ['Products', 'Masks, Gloves, Gowns, Face Shields'],
+                        ['Standards', 'WHO/CDC Guidelines'],
+                        ['Material', 'Medical Grade'],
+                        ['Sizes', 'S, M, L, XL, XXL'],
+                        ['Certification', 'CE, ISO'],
+                        ['Bulk Orders', 'Available']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=400&fit=crop'
+                },
+                // Construction
+                'commercial-1': {
+                    title: 'Commercial Complex - Project 1',
+                    subtitle: 'OmSanti Group',
+                    category: 'construction',
+                    description: 'Modern multi-story commercial building in prime location with state-of-the-art amenities.',
+                    specs: [
+                        ['Location', 'Prime Commercial Area'],
+                        ['Type', 'Multi-Story Commercial'],
+                        ['Total Area', '50,000 Sq Ft'],
+                        ['Floors', 'G+5'],
+                        ['Status', 'Under Construction'],
+                        ['Completion', '2026 Q4']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop'
+                },
+                'commercial-2': {
+                    title: 'Commercial Complex - Project 2',
+                    subtitle: 'OmSanti Group',
+                    category: 'construction',
+                    description: 'Premium commercial development with contemporary design and modern facilities.',
+                    specs: [
+                        ['Location', 'Business District'],
+                        ['Type', 'Premium Commercial'],
+                        ['Total Area', '75,000 Sq Ft'],
+                        ['Floors', 'G+7'],
+                        ['Parking', '100+ Cars'],
+                        ['Expected Completion', '2027 Q2']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1494145904049-0dca59b4bbad?w=600&h=400&fit=crop'
+                },
+                'apartment': {
+                    title: 'Luxury Apartment Complex',
+                    subtitle: 'OmSanti Group',
+                    category: 'construction',
+                    description: 'Prestigious residential project with modern amenities and spacious apartments.',
+                    specs: [
+                        ['Location', 'Premium Residential Area'],
+                        ['Configuration', '2BHK, 3BHK'],
+                        ['Total Units', '60 Apartments'],
+                        ['Amenities', 'Gym, Pool, Garden, Parking'],
+                        ['Status', 'Under Construction'],
+                        ['Possession', '2027 Q1']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&h=400&fit=crop'
+                },
+                // Plastic Products
+                'water-tanks': {
+                    title: 'Water Storage Tanks',
+                    subtitle: 'Himalaya Group',
+                    category: 'plastic-products',
+                    description: 'Heavy-duty rooftop water storage tanks in various capacities designed for long-lasting performance.',
+                    specs: [
+                        ['Capacity', '500L - 10,000L'],
+                        ['Material', 'Virgin LLDPE'],
+                        ['Layers', 'Multi-layer UV Protected'],
+                        ['Warranty', '10 Years'],
+                        ['Certification', 'ISI Certified'],
+                        ['Color Options', 'White, Blue, Yellow']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1580674285054-bed31e145f59?w=600&h=400&fit=crop'
+                },
+                'plastic-chairs': {
+                    title: 'Plastic Chairs',
+                    subtitle: 'Himalaya Group',
+                    category: 'plastic-products',
+                    description: 'Comfortable and durable plastic chairs for indoor and outdoor use in various designs.',
+                    specs: [
+                        ['Types', 'Armchair, Armless, Folding'],
+                        ['Material', 'Virgin PP/PE'],
+                        ['Load Capacity', 'Up to 150 KG'],
+                        ['Colors', 'Multiple Options'],
+                        ['Features', 'Stackable, UV Resistant'],
+                        ['Warranty', '1 Year']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=600&h=400&fit=crop'
+                },
+                'plastic-tables': {
+                    title: 'Plastic Tables',
+                    subtitle: 'Himalaya Group',
+                    category: 'plastic-products',
+                    description: 'Sturdy plastic tables suitable for homes, offices, events, and outdoor gatherings.',
+                    specs: [
+                        ['Sizes', 'Small, Medium, Large'],
+                        ['Shape', 'Round, Rectangle, Square'],
+                        ['Material', 'High-quality Plastic'],
+                        ['Load Capacity', 'Up to 100 KG'],
+                        ['Features', 'Foldable Options Available'],
+                        ['Application', 'Indoor/Outdoor']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=600&h=400&fit=crop'
+                },
+                'household-items': {
+                    title: 'Household Items',
+                    subtitle: 'Himalaya Group',
+                    category: 'plastic-products',
+                    description: 'Essential plastic household products including storage containers, bins, and daily-use items.',
+                    specs: [
+                        ['Range', 'Containers, Bins, Buckets'],
+                        ['Material', 'Food Grade Plastic'],
+                        ['Features', 'Airtight, Durable'],
+                        ['Sizes', 'Multiple Options'],
+                        ['Color', 'Various Colors'],
+                        ['Quality', 'Premium Grade']
+                    ],
+                    image: 'https://images.unsplash.com/photo-1584622781867-b2caedb30137?w=600&h=400&fit=crop'
+                }
+            };
+
+            const product = products[productId];
+            if (product) {
+                currentProductCategory = product.category;
+                document.getElementById('product-detail-title').textContent = product.title;
+                document.getElementById('product-detail-subtitle').textContent = product.subtitle;
+                document.getElementById('product-name').textContent = product.title;
+                document.getElementById('product-description').textContent = product.description;
+                document.getElementById('main-image').src = product.image;
+
+                // Update specifications
+                const specsContainer = document.getElementById('product-specs-content');
+                specsContainer.innerHTML = product.specs.map(spec => 
+                    `<div class="spec-item">
+                        <span class="spec-label">${spec[0]}:</span>
+                        <span>${spec[1]}</span>
+                    </div>`
+                ).join('');
+            }
+        }
+
+        // Form submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            event.target.reset();
+            return false;
+        }
+
+        // Scroll effect for navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.pageYOffset > 100) {
+                nav.style.padding = '0.5rem 0';
+            } else {
+                nav.style.padding = '1rem 0';
+            }
+        });
+
+        // Three.js 3D Paper Cup
+        let cup3DInitialized = false;
+        
+        function init3DCup() {
+            const container = document.getElementById('cup-3d-canvas');
+            if (!container || typeof THREE === 'undefined' || cup3DInitialized) return;
+
+            container.innerHTML = '';
+            cup3DInitialized = true;
+
+            const scene = new THREE.Scene();
+
+            const camera = new THREE.PerspectiveCamera(
+                38,
+                container.offsetWidth / container.offsetHeight,
+                0.1,
+                1000
+            );
+            camera.position.set(0, 0.15, 9.2);
+
+            const renderer = new THREE.WebGLRenderer({
+                antialias: true,
+                alpha: true,
+                powerPreference: "high-performance"
+            });
+
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            renderer.setSize(container.offsetWidth, container.offsetHeight);
+            renderer.setClearColor(0x000000, 0);
+            renderer.outputEncoding = THREE.sRGBEncoding;
+            container.appendChild(renderer.domElement);
+
+            // --- Premium Studio Lighting ---
+            scene.add(new THREE.AmbientLight(0xffffff, 0.55));
+
+            const keyLight = new THREE.DirectionalLight(0xffffff, 1.05);
+            keyLight.position.set(6, 7, 8);
+            scene.add(keyLight);
+
+            const fillLight = new THREE.DirectionalLight(0xffffff, 0.55);
+            fillLight.position.set(-6, 2, 6);
+            scene.add(fillLight);
+
+            const rimLight = new THREE.DirectionalLight(0xfff0d6, 0.55);
+            rimLight.position.set(0, 8, -8);
+            scene.add(rimLight);
+
+            // --- Soft shadow floor ---
+            const shadowPlane = new THREE.Mesh(
+                new THREE.PlaneGeometry(8, 8),
+                new THREE.MeshBasicMaterial({
+                    color: 0x000000,
+                    transparent: true,
+                    opacity: 0.18
+                })
+            );
+            shadowPlane.rotation.x = -Math.PI / 2;
+            shadowPlane.position.y = -2.05;
+            scene.add(shadowPlane);
+
+            // --- Cup Group ---
+            const cupGroup = new THREE.Group();
+            scene.add(cupGroup);
+
+            // ====== Materials ======
+            // Subtle paper texture using Canvas
+            const paperCanvas = document.createElement('canvas');
+            paperCanvas.width = 512;
+            paperCanvas.height = 512;
+            const ctx = paperCanvas.getContext('2d');
+
+            // base navy
+            ctx.fillStyle = '#0A2647';
+            ctx.fillRect(0, 0, 512, 512);
+
+            // paper grain
+            for (let i = 0; i < 5200; i++) {
+                const x = Math.random() * 512;
+                const y = Math.random() * 512;
+                const a = Math.random() * 0.06;
+                ctx.fillStyle = `rgba(255,255,255,${a})`;
+                ctx.fillRect(x, y, 1, 1);
+            }
+
+            // subtle vertical shading
+            const grad = ctx.createLinearGradient(0, 0, 512, 0);
+            grad.addColorStop(0, 'rgba(255,255,255,0.06)');
+            grad.addColorStop(0.5, 'rgba(0,0,0,0.02)');
+            grad.addColorStop(1, 'rgba(255,255,255,0.08)');
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, 512, 512);
+
+            const paperTexture = new THREE.CanvasTexture(paperCanvas);
+            paperTexture.wrapS = THREE.RepeatWrapping;
+            paperTexture.wrapT = THREE.RepeatWrapping;
+            paperTexture.repeat.set(1, 1);
+            paperTexture.encoding = THREE.sRGBEncoding;
+
+            const cupBodyMat = new THREE.MeshStandardMaterial({
+                map: paperTexture,
+                color: 0xffffff,
+                roughness: 0.55,
+                metalness: 0.05
+            });
+
+            const innerMat = new THREE.MeshStandardMaterial({
+                color: 0x081a2f,
+                roughness: 0.78,
+                metalness: 0.02,
+                side: THREE.BackSide
+            });
+
+            const goldMat = new THREE.MeshStandardMaterial({
+                color: 0xD4AF37,
+                roughness: 0.22,
+                metalness: 0.98
+            });
+
+            const rimMat = new THREE.MeshStandardMaterial({
+                color: 0x0d3a5f,
+                roughness: 0.33,
+                metalness: 0.18
+            });
+
+            // ====== Geometry ======
+            const cupBody = new THREE.Mesh(
+                new THREE.CylinderGeometry(1.35, 0.92, 3.85, 72, 1, true),
+                cupBodyMat
+            );
+            cupGroup.add(cupBody);
+
+            const innerCup = new THREE.Mesh(
+                new THREE.CylinderGeometry(1.28, 0.86, 3.75, 72, 1, true),
+                innerMat
+            );
+            cupGroup.add(innerCup);
+
+            const rim = new THREE.Mesh(
+                new THREE.TorusGeometry(1.35, 0.09, 24, 90),
+                rimMat
+            );
+            rim.position.y = 1.92;
+            rim.rotation.x = Math.PI / 2;
+            cupGroup.add(rim);
+
+            const bottom = new THREE.Mesh(
+                new THREE.CircleGeometry(0.92, 72),
+                new THREE.MeshStandardMaterial({
+                    color: 0x061427,
+                    roughness: 0.85,
+                    metalness: 0.02,
+                    side: THREE.DoubleSide
+                })
+            );
+            bottom.position.y = -1.92;
+            bottom.rotation.x = Math.PI / 2;
+            cupGroup.add(bottom);
+
+            const goldBand = new THREE.Mesh(
+                new THREE.CylinderGeometry(1.36, 1.02, 0.48, 72, 1, true),
+                goldMat
+            );
+            goldBand.position.y = 0.35;
+            cupGroup.add(goldBand);
+
+            // ====== Logo Print (Sante Global Logo) ======
+            // NOTE: We use a premium front print panel (slightly curved look via lighting)
+            const logoTexture = new THREE.TextureLoader().load("images/sante-logo.png");
+            logoTexture.encoding = THREE.sRGBEncoding;
+
+            const logoMat = new THREE.MeshStandardMaterial({
+                map: logoTexture,
+                transparent: true,
+                roughness: 0.7,
+                metalness: 0.02,
+                side: THREE.DoubleSide
+            });
+
+            const logoPlane = new THREE.Mesh(
+                new THREE.PlaneGeometry(2.2, 0.9),
+                logoMat
+            );
+
+            // Place on the front of the cup
+            logoPlane.position.set(0, 0.38, 1.36);
+            cupGroup.add(logoPlane);
+
+
+            // Subtle emboss wire (very faint)
+            const lines = new THREE.Mesh(
+                new THREE.CylinderGeometry(1.355, 0.925, 3.85, 72, 12, true),
+                new THREE.MeshBasicMaterial({
+                    color: 0xffffff,
+                    transparent: true,
+                    opacity: 0.045,
+                    wireframe: true
+                })
+            );
+            cupGroup.add(lines);
+
+            // Position + rotation
+            cupGroup.rotation.x = 0.12;
+            cupGroup.position.y = 0.08;
+
+            // --- Cinematic Auto Rotation Only ---
+            let t = 0;
+
+            function animate() {
+                requestAnimationFrame(animate);
+
+                // slow, premium rotation
+                cupGroup.rotation.y += 0.0022;
+
+                // gentle breathing
+                t += 0.01;
+                const s = 1 + Math.sin(t) * 0.006;
+                cupGroup.scale.set(s, s, s);
+
+                renderer.render(scene, camera);
+            }
+
+            animate();
+
+            // Resize
+            window.addEventListener('resize', () => {
+                if (container.offsetWidth > 0) {
+                    camera.aspect = container.offsetWidth / container.offsetHeight;
+                    camera.updateProjectionMatrix();
+                    renderer.setSize(container.offsetWidth, container.offsetHeight);
+                }
+            });
+        }
+
+        // Initialize 3D cup when on paper cups page
+        const observer = new MutationObserver(() => {
+            const paperCupsPage = document.getElementById('paper-cups-page');
+            if (paperCupsPage && paperCupsPage.classList.contains('active')) {
+                setTimeout(init3DCup, 100);
+                observer.disconnect();
+            }
+        });
+
+        observer.observe(document.body, {
+            attributes: true,
+            subtree: true,
+            attributeFilter: ['class']
+        });
+
+        // Also try to init on load if already on paper cups page
+        window.addEventListener('load', () => {
+            const paperCupsPage = document.getElementById('paper-cups-page');
+            if (paperCupsPage && paperCupsPage.classList.contains('active')) {
+                init3DCup();
+            }
+        });
+    </script>
+</body>
+</html>
